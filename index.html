@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Forever & Always</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="John_Legend_-_All_of_Me_Instrumental_(mp3.pm).mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-control" onclick="toggleMusic()">🎵 Click for Music</div>
+
+    <section class="v-section hero">
+        <div class="content">
+            <h1 class="reveal">Every Love Story is Beautiful...</h1>
+            <p class="reveal delay">But ours is my favorite.</p>
+            <div class="scroll-indicator">Scroll to travel back in time ↓</div>
+        </div>
+    </section>
+
+    <div class="timeline-container">
+        
+         <section class="v-section memory reverse">
+            <div class="memory-grid">
+                <div class="memory-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="vid001.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="memory-text">
+                    <span class="date">November 18, 2024</span>
+                    <h2>our very frist snap </h2>
+                    <p>I can still remember clearly , shy asf.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="v-section memory reverse">
+            <div class="memory-grid">
+                <div class="memory-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="vid002.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="memory-text">
+                    <span class="date">March 14, 2025</span>
+                    <h2>Our Frist Gift Exchange</h2>
+                    <p>Bliss.</p>
+                </div>
+            </div>
+        </section>
+
+         <section class="v-section memory reverse">
+            <div class="memory-grid">
+                <div class="memory-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="vid03.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="memory-text">
+                    <span class="date">June 16, 2025</span>
+                    <h2>Your Birthday</h2>
+                    <p>The amount of love & suprise on your face was Beautiful .</p>
+                </div>
+            </div>
+        </section>
+
+         <section class="v-section memory reverse">
+            <div class="memory-grid">
+                <div class="memory-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="vid04.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="memory-text">
+                    <span class="date">June 23, 2025</span>
+                    <h2>Our Signout</h2>
+                    <p>To Us .</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="v-section memory">
+            <div class="memory-grid">
+                <div class="memory-img" style="background-image: url('pix01.jpeg');"></div>
+                <div class="memory-text">
+                    <span class="date">January 30th, 2025</span>
+                    <h2>Your Graduation</h2>
+                    <p>i am proud of you, i love and cherish you forever baby.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <section class="v-section proposal">
+        <div class="proposal-box">
+            <h2 class="heart-pulse">❤️</h2>
+            <h1>Will you be my Valentine?</h1>
+            <div class="options">
+                <button class="btn-yes" onclick="celebrate()">YES!</button>
+                <button class="btn-no" id="no-btn">No</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

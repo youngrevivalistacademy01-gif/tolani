@@ -1,0 +1,74 @@
+:root {
+    --bg-color: #fffaf0; /* Cream */
+    --accent-red: #8B0000; /* Deep Wine */
+    --text-dark: #2d2d2d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+.v-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10%;
+    position: relative;
+}
+
+/* Music Toggle */
+.music-control {
+    position: fixed; top: 20px; right: 20px;
+    background: rgba(139, 0, 0, 0.1);
+    padding: 10px 20px; border-radius: 30px;
+    cursor: pointer; z-index: 1000;
+    font-size: 0.8rem; border: 1px solid var(--accent-red);
+}
+
+/* Hero Style */
+.hero h1 { font-family: 'Dancing Script', cursive; font-size: 4rem; color: var(--accent-red); }
+
+/* Memory Grid */
+.memory-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 50px; align-items: center; width: 100%;
+}
+
+.reverse .memory-grid { direction: rtl; }
+.reverse .memory-text { direction: ltr; }
+
+.memory-img, .memory-video {
+    height: 500px; width: 100%;
+    background-size: cover; background-position: center;
+    border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+video { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+
+.memory-text h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin: 10px 0; }
+.date { color: var(--accent-red); font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+
+/* Proposal Section */
+.proposal { background: var(--accent-red); color: white; text-align: center; }
+.proposal h1 { font-family: 'Dancing Script', cursive; font-size: 5rem; margin-top: 20px; }
+
+.options { margin-top: 40px; }
+.btn-yes, .btn-no {
+    padding: 15px 50px; border-radius: 50px; border: none;
+    font-size: 1.2rem; cursor: pointer; margin: 0 10px; font-weight: bold;
+}
+.btn-yes { background: white; color: var(--accent-red); }
+.btn-no { background: transparent; color: white; border: 1px solid white; }
+
+.heart-pulse { font-size: 4rem; animation: pulse 1.5s infinite; }
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
